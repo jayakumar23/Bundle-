@@ -1,6 +1,6 @@
 <?php
 /*
-Plugin Name: Sakthi Business Manager
+Plugin Name: Anantha Silks Manager
 Description: Inventory System V29.13 (App Mode - WordPress Hidden)
 Version: 29.13
 Author: Hj
@@ -93,7 +93,7 @@ function sbm_auto_add_master($val, $type) {
 // 2. MENU
 add_action('admin_menu', 'sbm_create_menu');
 function sbm_create_menu() {
-    add_menu_page('Sakthi Manager', 'Sakthi Manager', 'read', 'sakthi-manager', 'sbm_ui', 'dashicons-store', 6);
+    add_menu_page('Anantha Silks', 'Anantha Silks', 'read', 'sakthi-manager', 'sbm_ui', 'dashicons-store', 6);
     add_submenu_page('sakthi-manager', 'Inventory', 'Inventory', 'read', 'sbm-inventory', 'sbm_ui');
 }
 function sbm_ui() { require_once plugin_dir_path(__FILE__) . 'inventory_ui.php'; }
@@ -495,7 +495,7 @@ function sbm_export_excel() {
     echo '<html xmlns:x="urn:schemas-microsoft-com:office:excel"><head><meta http-equiv="content-type" content="text/plain; charset=UTF-8"/></head><body>';
     echo '<table cellspacing="0" cellpadding="0" style="border-collapse:collapse; border:0.5pt solid #000; font-family:Calibri, sans-serif; font-size:11pt;">';
     echo '<col width="80"><col width="80"><col width="150"><col width="100"><col width="80"><col width="80"><col width="150"><col width="50"><col width="100"><col width="100"><col width="150"><col width="150"><col width="150">';
-    echo '<tr><th colspan="13" style="font-size:14pt; height:40px; text-align:center; border:none; font-weight:bold;">Sakthi Fabrics - Inventory Report</th></tr>';
+    echo '<tr><th colspan="13" style="font-size:14pt; height:40px; text-align:center; border:none; font-weight:bold;">Anantha Silks - Inventory Report</th></tr>';
     echo '<tr><td colspan="3" style="border:none; padding:5px;"><b>Date From:</b> ' . date('d-m-Y', strtotime($from)) . '</td><td colspan="3" style="border:none; padding:5px;"><b>Date To:</b> ' . date('d-m-Y', strtotime($to)) . '</td><td colspan="7" style="border:none;"></td></tr>';
     echo '<tr style="height:10px;"><td colspan="13" style="border:none;"></td></tr>';
     
@@ -566,7 +566,7 @@ function sbm_load_fullscreen() {
         <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-            <title>Sakthi Fabrics Inventory</title>
+            <title>Anantha Silks Inventory</title>
             <link rel="icon" type="image/png" href="http://192.168.29.79/bundle/wp-content/uploads/2026/01/512x512.png">
             <script src="<?php echo includes_url('js/jquery/jquery.min.js'); ?>"></script>
             <script>var ajaxurl = "<?php echo admin_url('admin-ajax.php'); ?>";</script>
