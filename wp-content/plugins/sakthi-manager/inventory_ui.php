@@ -213,7 +213,7 @@ $o_stats = $wpdb->get_row("SELECT SUM(CASE WHEN DATE(order_date)='$d_today' AND 
 
 <div class="wrap">
     <div class="head no-print">
-        <div><div class="title">Sakthi<span>Fabrics</span></div><div class="sub-ti">Inventory Management</div></div>
+        <div><div class="title">Anantha<span>Silks</span></div><div class="sub-ti">Inventory Management</div></div>
         <button class="ico-btn" style="background:#e2e8f0; width:40px; height:40px; border-radius:50%; justify-content:center;" onclick="openExp()" title="Export to Excel">
             <span class="material-symbols-outlined">download</span>
         </button>
